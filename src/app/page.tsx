@@ -206,7 +206,7 @@ export default function LandingPage() {
               id: "2",              name: "Marcus Chen",              role: "Fragrance Consultant",              imageSrc: "http://img.b2bpic.net/free-photo/thoughtful-blond-business-woman-sitting-couch_23-2148095700.jpg?_wi=2",              imageAlt: "Marcus Chen"
             },
             {
-              id: "3",              name: "Lucia Rossi",              role: "Scent Curator",              imageSrc: "http://img.b2bpic.net/free-photo/shot-beautiful-young-businesswoman-wearing-blue-chiffon-shirt-while-standing-with-folded-arms-black-wall_158595-6867.jpg?_wi=2",              imageAlt: "Lucia Rossi"
+              id: "3",              name: "Lucia Rossi",              role: "Scent Curator",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3A47KqSdGj7sEG8mcGU4TIVm5ml/smiling-female-student-approximately-20--1771845858654-5c229528.png",              imageAlt: "Lucia Rossi"
             },
             {
               id: "4",              name: "James Mitchell",              role: "Customer Experience Manager",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiling-woman-black-shirt-posing-white-background-high-quality-photo_114579-60993.jpg?_wi=2",              imageAlt: "James Mitchell"
