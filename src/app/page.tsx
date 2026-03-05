@@ -119,7 +119,7 @@ export default function LandingPage() {
           tagAnimation="slide-up"
           testimonials={[
             {
-              id: "1",              name: "Sarah Johnson, Luxury Lifestyle Blogger",              date: "Date: 15 December 2024",              title: "Absolutely Exquisite Collection",              quote: "Idial has completely transformed my fragrance wardrobe. The quality is exceptional and the customer service is unmatched. I've found several signature scents that I absolutely adore.",              tag: "Verified Purchase",              avatarSrc: "http://img.b2bpic.net/free-photo/blonde-young-woman-looking-up_23-2148396283.jpg",              imageSrc: "http://img.b2bpic.net/free-photo/blonde-young-woman-looking-up_23-2148396283.jpg?_wi=1"
+              id: "1",              name: "Sarah Johnson, Luxury Lifestyle Blogger",              date: "Date: 15 December 2024",              title: "Absolutely Exquisite Collection",              quote: "Idial has completely transformed my fragrance wardrobe. The quality is exceptional and the customer service is unmatched. I've found several signature scents that I absolutely adore.",              tag: "Verified Purchase",              avatarSrc: "http://img.b2bpic.net/premium-photo/stylish-twin-sisters-showcasing-unique-fashion-strong-family-bonds-modern-setting_1326977-22852.jpg?id=418068568",              imageSrc: "http://img.b2bpic.net/free-photo/high-fashion-portrait-young-elegant-blonde-woman-black-wool-hat-wearing-oversize-white-fringe-poncho-with-long-grey-dress_273443-3799.jpg?id=11195909"
             },
             {
               id: "2",              name: "Michael Chen, Fragrance Enthusiast",              date: "Date: 12 December 2024",              title: "Premium Quality Every Time",              quote: "The curated selection at Idial is truly impressive. Every fragrance I've purchased has exceeded my expectations. This is my go-to destination for luxury perfumes.",              tag: "Verified Purchase",              avatarSrc: "http://img.b2bpic.net/free-photo/thoughtful-blond-business-woman-sitting-couch_23-2148095700.jpg",              imageSrc: "http://img.b2bpic.net/free-photo/thoughtful-blond-business-woman-sitting-couch_23-2148095700.jpg?_wi=1"
@@ -200,7 +200,7 @@ export default function LandingPage() {
           tagAnimation="opacity"
           team={[
             {
-              id: "1",              name: "Alexandra Sterling",              role: "Master Perfumer",              imageSrc: "http://img.b2bpic.net/free-photo/blonde-young-woman-looking-up_23-2148396283.jpg?_wi=2",              imageAlt: "Alexandra Sterling"
+              id: "1",              name: "Alexandra Sterling",              role: "Master Perfumer",              imageSrc: "http://img.b2bpic.net/free-photo/pretty-woman-long-brown-dress-enjoying-sunny-day-lovable-white-girl-retro-attire-walking-down-street_197531-11307.jpg?id=11935547",              imageAlt: "Alexandra Sterling"
             },
             {
               id: "2",              name: "Marcus Chen",              role: "Fragrance Consultant",              imageSrc: "http://img.b2bpic.net/free-photo/thoughtful-blond-business-woman-sitting-couch_23-2148095700.jpg?_wi=2",              imageAlt: "Marcus Chen"
