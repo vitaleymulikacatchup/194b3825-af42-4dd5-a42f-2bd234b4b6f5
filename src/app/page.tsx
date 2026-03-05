@@ -78,7 +78,7 @@ export default function LandingPage() {
             { value: "15+", title: "Years of Excellence" },
             { value: "500+", title: "Premium Fragrances" }
           ]}
-          imageSrc="http://img.b2bpic.net/free-photo/luxurious-lifestyle-concept-table_23-2148229220.jpg"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3A47KqSdGj7sEG8mcGU4TIVm5ml/uploaded-1771850674704-2zcygfwe.mp4"
           imageAlt="Luxury Perfume Collection"
           mediaAnimation="slide-up"
           metricsAnimation="slide-up"
