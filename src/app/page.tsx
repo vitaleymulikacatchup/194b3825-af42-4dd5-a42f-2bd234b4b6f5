@@ -195,24 +195,25 @@ export default function LandingPage() {
       <div id="team" data-section="team">
         <TeamCardFive
           title="Meet Our Fragrance Experts"
+          description="Our passionate team of fragrance specialists brings decades of combined experience to help you find your perfect scent."
           tag="Team"
           tagAnimation="opacity"
-          membersAnimation="slide-up"
-          members={[
+          team={[
             {
-              id: "1",              name: "Alexandra Sterling",              imageSrc: "http://img.b2bpic.net/free-photo/blonde-young-woman-looking-up_23-2148396283.jpg",              imageAlt: "Alexandra Sterling"
+              id: "1",              name: "Alexandra Sterling",              role: "Master Perfumer",              imageSrc: "http://img.b2bpic.net/free-photo/blonde-young-woman-looking-up_23-2148396283.jpg",              imageAlt: "Alexandra Sterling"
             },
             {
-              id: "2",              name: "Marcus Chen",              imageSrc: "http://img.b2bpic.net/free-photo/thoughtful-blond-business-woman-sitting-couch_23-2148095700.jpg",              imageAlt: "Marcus Chen"
+              id: "2",              name: "Marcus Chen",              role: "Fragrance Consultant",              imageSrc: "http://img.b2bpic.net/free-photo/thoughtful-blond-business-woman-sitting-couch_23-2148095700.jpg",              imageAlt: "Marcus Chen"
             },
             {
-              id: "3",              name: "Lucia Rossi",              imageSrc: "http://img.b2bpic.net/free-photo/shot-beautiful-young-businesswoman-wearing-blue-chiffon-shirt-while-standing-with-folded-arms-black-wall_158595-6867.jpg",              imageAlt: "Lucia Rossi"
+              id: "3",              name: "Lucia Rossi",              role: "Scent Curator",              imageSrc: "http://img.b2bpic.net/free-photo/shot-beautiful-young-businesswoman-wearing-blue-chiffon-shirt-while-standing-with-folded-arms-black-wall_158595-6867.jpg",              imageAlt: "Lucia Rossi"
             },
             {
-              id: "4",              name: "James Mitchell",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiling-woman-black-shirt-posing-white-background-high-quality-photo_114579-60993.jpg",              imageAlt: "James Mitchell"
+              id: "4",              name: "James Mitchell",              role: "Customer Experience Manager",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiling-woman-black-shirt-posing-white-background-high-quality-photo_114579-60993.jpg",              imageAlt: "James Mitchell"
             }
           ]}
-          memberVariant="default"
+          animationType="slide-up"
+          textboxLayout="default"
           useInvertedBackground={true}
         />
       </div>
