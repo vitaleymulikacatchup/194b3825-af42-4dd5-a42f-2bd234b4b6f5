@@ -8,6 +8,7 @@ import ProductCardFour from '@/components/sections/product/ProductCardFour';
 import TestimonialCardFive from '@/components/sections/testimonial/TestimonialCardFive';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import FaqBase from '@/components/sections/faq/FaqBase';
+import TeamCardFive from '@/components/sections/team/TeamCardFive';
 import FooterLogoEmphasis from '@/components/sections/footer/FooterLogoEmphasis';
 import { Sparkles, Heart, Award, Star, HelpCircle } from "lucide-react";
 
@@ -188,6 +189,31 @@ export default function LandingPage() {
           faqsAnimation="slide-up"
           animationType="smooth"
           showCard={true}
+        />
+      </div>
+
+      <div id="team" data-section="team">
+        <TeamCardFive
+          title="Meet Our Fragrance Experts"
+          tag="Team"
+          tagAnimation="opacity"
+          membersAnimation="slide-up"
+          members={[
+            {
+              id: "1",              name: "Alexandra Sterling",              imageSrc: "http://img.b2bpic.net/free-photo/blonde-young-woman-looking-up_23-2148396283.jpg",              imageAlt: "Alexandra Sterling"
+            },
+            {
+              id: "2",              name: "Marcus Chen",              imageSrc: "http://img.b2bpic.net/free-photo/thoughtful-blond-business-woman-sitting-couch_23-2148095700.jpg",              imageAlt: "Marcus Chen"
+            },
+            {
+              id: "3",              name: "Lucia Rossi",              imageSrc: "http://img.b2bpic.net/free-photo/shot-beautiful-young-businesswoman-wearing-blue-chiffon-shirt-while-standing-with-folded-arms-black-wall_158595-6867.jpg",              imageAlt: "Lucia Rossi"
+            },
+            {
+              id: "4",              name: "James Mitchell",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiling-woman-black-shirt-posing-white-background-high-quality-photo_114579-60993.jpg",              imageAlt: "James Mitchell"
+            }
+          ]}
+          memberVariant="default"
+          useInvertedBackground={true}
         />
       </div>
 
