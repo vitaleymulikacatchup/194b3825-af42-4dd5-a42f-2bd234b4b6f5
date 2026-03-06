@@ -94,10 +94,10 @@ export default function LandingPage() {
           tagIcon={Award}
           tagAnimation="slide-up"
           products={[
-            { id: "1", name: "Oud Elegance", price: "$189", variant: "Rich Amber • 100ml", imageSrc: "http://img.b2bpic.net/free-photo/elegant-vegan-alcohol-arrangement_23-2149337693.jpg", imageAlt: "Oud Elegance Perfume" },
+            { id: "1", name: "Oud Elegance", price: "$189", variant: "Rich Amber • 100ml", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3A47KqSdGj7sEG8mcGU4TIVm5ml/professional-logo-for-an-artificial-inte-1772709257099-080e3c54.png", imageAlt: "Oud Elegance Perfume" },
             { id: "2", name: "Rose Temptation", price: "$156", variant: "Floral Rose • 75ml", imageSrc: "http://img.b2bpic.net/free-photo/ecofriendly-beauty-product_23-2150669154.jpg", imageAlt: "Rose Temptation Perfume" },
             { id: "3", name: "Vanilla Dream", price: "$142", variant: "Warm Vanilla • 100ml", imageSrc: "http://img.b2bpic.net/free-photo/decor-composition-interior-house_169016-1458.jpg", imageAlt: "Vanilla Dream Perfume" },
-            { id: "4", name: "Musk Seduction", price: "$165", variant: "Sensual Musk • 100ml", imageSrc: "http://img.b2bpic.net/free-photo/everyday-bath-utensils-dark-marble-background_58702-17750.jpg", imageAlt: "Musk Seduction Perfume" }
+            { id: "4", name: "Musk Seduction", price: "$165", variant: "Sensual Musk • 100ml", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3A47KqSdGj7sEG8mcGU4TIVm5ml/portrait-of-a-young-man-david-kim-25-yea-1771845858585-8f9f4f05.png", imageAlt: "Musk Seduction Perfume" }
           ]}
           gridVariant="uniform-all-items-equal"
           animationType="slide-up"
