@@ -1,18 +1,45 @@
 import type { Metadata } from "next";
+import { DM_Sans } from "next/font/google";
+import { Inter } from "next/font/google";
+import "./globals.css";
+import { ServiceWrapper } from "@/components/ServiceWrapper";
+import Tag from "@/tag/Tag";
+
+const dmSans = DM_Sans({
+  variable: "--font-dm-sans",  subsets: ["latin"],
+});
+
+const inter = Inter({
+  variable: "--font-inter",  subsets: ["latin"],
+});
 
 export const metadata: Metadata = {
-  title: "Idial - Premium Fragrances",  description: "Discover your signature scent with Idial's curated collection of luxury fragrances from around the world."};
+  title: "Idial - Luxury Perfumes & Fragrances",  description: "Discover premium luxury fragrances from the world's finest fragrance houses. Explore our curated collection of exclusive perfumes and find your signature scent.",  keywords: "luxury perfumes, fragrances, designer perfumes, premium scents, fragrance shop",  openGraph: {
+    title: "Idial - Luxury Perfumes & Fragrances",    description: "Discover premium luxury fragrances from the world's finest fragrance houses.",    siteName: "Idial",    type: "website"
+  },
+  twitter: {
+    card: "summary_large_image",    title: "Idial - Luxury Perfumes",    description: "Discover premium fragrances from world-renowned houses."
+  },
+  robots: {
+    index: true,
+    follow: true
+  }
+};
 
 export default function RootLayout({
   children,
-}: {
+}: Readonly<{
   children: React.ReactNode;
-}) {
+}>) {
   return (
-    <html lang="en">
-      <body>
-        {children}
-      
+    <html lang="en" suppressHydrationWarning>
+      <ServiceWrapper>
+        <body
+          className={`${dmSans.variable} ${inter.variable} antialiased`}
+        >
+          <Tag />
+          {children}
+        
         <script
           dangerouslySetInnerHTML={{
             __html: `
@@ -1380,6 +1407,7 @@ export default function RootLayout({
           }}
         />
       </body>
+      </ServiceWrapper>
     </html>
   );
 }
