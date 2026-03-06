@@ -95,9 +95,9 @@ export default function LandingPage() {
           tagAnimation="slide-up"
           products={[
             { id: "1", name: "Oud Elegance", price: "$189", variant: "Rich Amber • 100ml", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3A47KqSdGj7sEG8mcGU4TIVm5ml/uploaded-1772780724812-3ayif7hr.jpg", imageAlt: "Oud Elegance Perfume" },
-            { id: "2", name: "Rose Temptation", price: "$156", variant: "Floral Rose • 75ml", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3A47KqSdGj7sEG8mcGU4TIVm5ml/uploaded-1772782255059-p7t2g3si.jpg", imageAlt: "Rose Temptation Perfume" },
-            { id: "3", name: "Vanilla Dream", price: "$142", variant: "Warm Vanilla • 100ml", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3A47KqSdGj7sEG8mcGU4TIVm5ml/uploaded-1772782255059-p7t2g3si.jpg", imageAlt: "Vanilla Dream Perfume" },
-            { id: "4", name: "Musk Seduction", price: "$165", variant: "Sensual Musk • 100ml", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3A47KqSdGj7sEG8mcGU4TIVm5ml/uploaded-1772782255059-p7t2g3si.jpg", imageAlt: "Musk Seduction Perfume" }
+            { id: "2", name: "Rose Temptation", price: "$156", variant: "Floral Rose • 75ml", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3A47KqSdGj7sEG8mcGU4TIVm5ml/the-chuchuka-plasma-video-card-designed--1771844239648-07e32587.png", imageAlt: "Rose Temptation Perfume" },
+            { id: "3", name: "Vanilla Dream", price: "$142", variant: "Warm Vanilla • 100ml", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3A47KqSdGj7sEG8mcGU4TIVm5ml/the-chuchuka-plasma-video-card-designed--1771844239648-07e32587.png", imageAlt: "Vanilla Dream Perfume" },
+            { id: "4", name: "Musk Seduction", price: "$165", variant: "Sensual Musk • 100ml", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3A47KqSdGj7sEG8mcGU4TIVm5ml/the-chuchuka-plasma-video-card-designed--1771844239648-07e32587.png", imageAlt: "Musk Seduction Perfume" }
           ]}
           gridVariant="uniform-all-items-equal"
           animationType="slide-up"
