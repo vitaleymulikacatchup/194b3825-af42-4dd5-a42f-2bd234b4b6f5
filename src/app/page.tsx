@@ -10,7 +10,6 @@ import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import FaqBase from '@/components/sections/faq/FaqBase';
 import TeamCardFive from '@/components/sections/team/TeamCardFive';
 import FooterLogoEmphasis from '@/components/sections/footer/FooterLogoEmphasis';
-import FloatingGradientBackground from '@/components/background/floatingGradientBackground/FloatingGradientBackground';
 import { Sparkles, Heart, Award, Star, HelpCircle } from "lucide-react";
 
 export default function LandingPage() {
@@ -41,8 +40,7 @@ export default function LandingPage() {
         />
       </div>
 
-      <div id="hero" data-section="hero" className="relative">
-        <FloatingGradientBackground />
+      <div id="hero" data-section="hero">
         <HeroBillboardRotatedCarousel
           title="Discover Your Signature Scent"
           description="Indulge in our curated collection of luxury fragrances from around the world. Each bottle tells a story of elegance, sophistication, and timeless beauty."
